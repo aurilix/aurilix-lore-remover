@@ -1,0 +1,10 @@
+name: LoreRemover
+version: 1.0-SNAPSHOT
+main: com.yourname.loreremover.LoreRemover
+api-version: 1.13
+commands:
+  removelore:
+    description: Removes all lore from items in all online players' inventories.
+    usage: /removelore
+    permission: loreremover.use
+    permission-message: You do not have permission to use this command.
